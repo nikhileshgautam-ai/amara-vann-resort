@@ -7,6 +7,9 @@ reach the business on WhatsApp or by phone.
 There is **no login, no admin panel, no database and no payment gateway**, by
 design. Every page is pre-rendered as static HTML.
 
+**Live demo:** https://nikhileshgautam-ai.github.io/amara-vann-resort/
+(the business, reviews and phone numbers are made-up demo content).
+
 ## Stack
 
 | Layer      | Choice                                        |
@@ -18,7 +21,7 @@ design. Every page is pre-rendered as static HTML.
 | Motion     | Framer Motion (entrance reveals only)          |
 | Icons      | lucide-react                                   |
 | Fonts      | Self-hosted via Fontsource (no external calls) |
-| Hosting    | Vercel (or any static-capable host)            |
+| Hosting    | GitHub Pages (or any static-capable host)      |
 
 ## Getting started
 

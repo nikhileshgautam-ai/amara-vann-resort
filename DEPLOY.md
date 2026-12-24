@@ -13,7 +13,7 @@ has them, and an initial commit on GitHub's side would force a merge).
 
 ## 2. Push
 
-Open PowerShell in `E:\Claude-Projects\Resort Website`:
+Open PowerShell in the project folder:
 
 ```powershell
 git remote add origin https://github.com/<your-username>/<repo-name>.git
